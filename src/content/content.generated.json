@@ -766,23 +766,33 @@
           },
           {
             "label": "Main Heading",
-            "en": "A Message from Our CEO",
-            "ar": "كلمة الرئيس التنفيذي"
+            "en": "Dear Valued Customers and Partners",
+            "ar": "عملاؤنا وشركاؤنا الكرام"
           },
           {
-            "label": "Salutation",
-            "en": "Dear Valued Customers and Partners,",
-            "ar": "عملاؤنا وشركاؤنا الكرام،"
+            "label": "Lead",
+            "en": "At Masdar Al Hayat, we believe the future of food is shaped by curiosity, creativity, and a deep understanding of the people we serve.",
+            "ar": "في مصدر الحياة، نؤمن بأن مستقبل الغذاء يتشكّل بالفضول والإبداع والفهم العميق للناس الذين نخدمهم."
           },
           {
             "label": "Paragraph 1",
-            "en": "At Masdar Al Hayat for Food Industries, we don’t just make food and baked goods — we create experiences. Inspired by Saudi Arabia’s Vision 2030, we strive to redefine taste, quality, and innovation, taking our local industry to global heights.",
-            "ar": "في شركة مصدر الحياة للصناعات الغذائية، نحن لا نصنع الأغذية والمخبوزات فحسب — بل نصنع تجارب. مستلهمين من رؤية السعودية 2030، نسعى لإعادة تعريف الطعم والجودة والابتكار، ورفع صناعتنا المحلية إلى آفاق عالمية."
+            "en": "Our role is not only to make food and baked goods, but to create products and experiences that bring people together and add value to everyday life.",
+            "ar": "لا يقتصر دورنا على صناعة الأغذية والمخبوزات، بل يمتد إلى ابتكار منتجات وتجارب تجمع الناس وتضيف قيمة إلى حياتهم اليومية."
           },
           {
             "label": "Paragraph 2",
-            "en": "Every product reflects our promise: the finest ingredients, world-class standards, and moments of joy that bring people together. Your trust drives us to keep innovating and to remain your first choice in local and regional markets.",
-            "ar": "كل منتج نقدمه هو وعد بالجودة: أجود المكونات، وأعلى المعايير العالمية، ولحظات سعادة تجمع الناس معًا. ثقتكم هي ما يدفعنا للابتكار المستمر ولنبقى خياركم الأول في الأسواق المحلية والإقليمية."
+            "en": "In the fast-moving FMCG industry, lasting growth comes from looking ahead. We must listen closely to consumers, invest in research and innovation, and turn fresh ideas into products that meet changing needs. By combining quality ingredients, modern capabilities, and local insight, we can build brands that earn trust and compete with confidence in Saudi Arabia and beyond.",
+            "ar": "في قطاع السلع الاستهلاكية سريعة التداول، يأتي النمو المستدام من استشراف المستقبل. علينا أن نصغي جيدًا إلى المستهلكين، وأن نستثمر في البحث والابتكار، وأن نحوّل الأفكار الجديدة إلى منتجات تلبي احتياجاتهم المتغيرة. ومن خلال الجمع بين المكونات عالية الجودة والقدرات الحديثة والفهم المحلي، نستطيع بناء علامات تجارية تكسب الثقة وتنافس باقتدار في المملكة العربية السعودية وخارجها."
+          },
+          {
+            "label": "Quote",
+            "en": "My advice to the next generation of FMCG leaders is simple: stay curious, welcome new ideas, and never lose sight of the consumer. Don’t be afraid to take calculated risks. Progress depends on the courage to test new ideas, learn from experience, and keep moving forward.",
+            "ar": "نصيحتي للجيل القادم من قادة قطاع السلع الاستهلاكية سريعة التداول بسيطة: حافظوا على فضولكم، ورحّبوا بالأفكار الجديدة، ولا تغفلوا عن المستهلك أبدًا. لا تخشوا خوض المخاطر المدروسة، فالتقدّم يعتمد على الشجاعة في تجربة الأفكار الجديدة، والتعلّم من التجربة، والمضي قدمًا."
+          },
+          {
+            "label": "Paragraph 3",
+            "en": "Inspired by Saudi Vision 2030, we are proud to contribute to a more dynamic food industry and help take Saudi-made products to wider markets. Thank you for your trust and partnership. Together, we can shape a future full of possibility.",
+            "ar": "مستلهمين من رؤية السعودية 2030، نفخر بالإسهام في صناعة غذائية أكثر حيوية، وفي إيصال المنتجات السعودية الصنع إلى أسواق أوسع. نشكركم على ثقتكم وشراكتكم، ومعًا نستطيع أن نصنع مستقبلًا مليئًا بالفرص."
           },
           {
             "label": "Name",
@@ -791,7 +801,7 @@
           },
           {
             "label": "Role",
-            "en": "CEO",
+            "en": "Chief Executive Officer",
             "ar": "الرئيس التنفيذي"
           },
           {
@@ -800,14 +810,19 @@
             "ar": "شركة مصدر الحياة للصناعات الغذائية (فونتي)"
           },
           {
+            "label": "Bio Kicker",
+            "en": "Leadership",
+            "ar": "القيادة"
+          },
+          {
             "label": "Bio Label",
             "en": "About the CEO",
             "ar": "نبذة عن الرئيس التنفيذي"
           },
           {
             "label": "Bio",
-            "en": "A business leader who’s confident to challenge the status quo and guide any organization from failure to success and prosperity. My expertise in the FMCG industry as a growth builder was centered on boosting top-line sales while maintaining operational costs to increase margins and bottom-line profits.",
-            "ar": "قائد أعمال يتحدى الوضع الراهن بثقة، وقادر على الانتقال بأي مؤسسة من التعثر إلى النجاح والازدهار. تركزت خبرتي في قطاع السلع الاستهلاكية سريعة التداول، بصفتي صانعًا للنمو، على تعزيز المبيعات مع الحفاظ على التكاليف التشغيلية لزيادة الهوامش وصافي الأرباح."
+            "en": "Eng. Mohammed Binmahfoodh is an innovation-focused business leader with deep experience in the FMCG industry. He builds growth by turning new ideas into better products, stronger customer experiences, and lasting value. His leadership combines a clear vision for the future with a sharp focus on execution—growing sales, strengthening operational performance, and building brands that earn trust across local and regional markets.",
+            "ar": "م. محمد بن محفوظ قائد أعمال يركّز على الابتكار ويتمتع بخبرة واسعة في قطاع السلع الاستهلاكية سريعة التداول. يبني النمو من خلال تحويل الأفكار الجديدة إلى منتجات أفضل وتجارب أقوى للعملاء وقيمة مستدامة. وتجمع قيادته بين رؤية واضحة للمستقبل وتركيز دقيق على التنفيذ، من خلال تنمية المبيعات وتعزيز الأداء التشغيلي وبناء علامات تجارية تحظى بالثقة في الأسواق المحلية والإقليمية."
           }
         ]
       },
