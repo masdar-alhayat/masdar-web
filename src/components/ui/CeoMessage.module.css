@@ -1,0 +1,260 @@
+.section {
+  overflow: hidden;
+  background: var(--mah-cream)
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr);
+  align-items: start;
+  gap: clamp(2.5rem, 6vw, 6.5rem)
+}
+
+/* Portrait (as in the first version): the headscarf rises above the green panel; the nameplate sits in the bottom end corner. */
+.figure {
+  position: relative;
+  width: 100%;
+  max-width: 30rem;
+  margin: 0
+}
+
+.figure::before {
+  content: "";
+  position: absolute;
+  inset-block: 16% -1.1rem;
+  inset-inline: -1.1rem 2.2rem;
+  border: 1px solid var(--mah-gold);
+  border-radius: 1.8rem;
+  opacity: .7
+}
+
+.stage {
+  position: relative;
+  aspect-ratio: 10 / 12.2;
+  overflow: hidden;
+  border-radius: 0 0 1.8rem 1.8rem
+}
+
+.panel {
+  position: absolute;
+  inset: 10% 0 0;
+  overflow: hidden;
+  border-radius: 1.8rem;
+  background: radial-gradient(75% 55% at 50% 28%, #3d7f47 0%, var(--mah-green-900) 58%, var(--mah-green-950) 100%)
+}
+
+.panel::before,
+.panel::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 27%;
+  width: 82%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(206, 163, 109, .55);
+  border-radius: 50%;
+  transform: translate(-50%, -50%)
+}
+
+.panel::after {
+  width: 112%;
+  border-color: rgba(206, 163, 109, .24)
+}
+
+.portrait {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 92%;
+  height: auto;
+  transform: translateX(-50%)
+}
+
+.shade {
+  position: absolute;
+  inset: 60% 0 0;
+  background: linear-gradient(180deg, rgba(18, 57, 31, 0) 0%, rgba(18, 57, 31, .86) 42%, var(--mah-green-950) 72%)
+}
+
+.nameplate {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 0 clamp(1.4rem, 2.4vw, 2.1rem) clamp(1.4rem, 2.2vw, 1.9rem);
+  color: #fff;
+  text-align: end
+}
+
+.nameplate::before {
+  content: "";
+  width: 3rem;
+  height: 2px;
+  margin-bottom: .9rem;
+  background: var(--mah-sand)
+}
+
+.nameplate strong {
+  font-size: clamp(1.3rem, 1.75vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -.02em
+}
+
+.role {
+  margin-top: .45rem;
+  color: var(--mah-sand);
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  line-height: 1.5;
+  text-transform: uppercase
+}
+
+.company {
+  color: rgba(255, 255, 255, .86);
+  font-size: .9rem;
+  line-height: 1.55
+}
+
+/* Message */
+.copy h2 {
+  margin-bottom: 1.25rem;
+  color: var(--mah-green-950)
+}
+
+.mark {
+  display: block;
+  width: 2.4rem;
+  height: 2.4rem;
+  margin-bottom: 1.5rem;
+  fill: var(--mah-gold);
+  stroke: none;
+  transform: rotate(180deg)
+}
+
+.message p {
+  max-width: 64ch;
+  margin-bottom: 1.25rem
+}
+
+.message .lead {
+  color: var(--mah-charcoal);
+  font-weight: 700;
+  line-height: 1.65
+}
+
+.quote {
+  margin: 1.9rem 0;
+  padding: .15rem 0 .15rem clamp(1.1rem, 2vw, 1.5rem);
+  border-inline-start: 3px solid var(--mah-gold)
+}
+
+.quote p {
+  margin: 0;
+  color: var(--mah-green-900);
+  font-weight: 700;
+  line-height: 1.7
+}
+
+.message .signature {
+  display: flex;
+  flex-direction: column;
+  margin: 2.2rem 0 0;
+  padding-top: 1.35rem;
+  border-top: 1px solid rgba(30, 78, 42, .16);
+  line-height: 1.5
+}
+
+.signature strong {
+  color: var(--mah-green-950);
+  font-size: 1.05rem;
+  font-weight: 700
+}
+
+.signature span {
+  margin-top: .25rem;
+  color: var(--mah-charcoal-700);
+  font-size: .9rem
+}
+
+/* About the CEO */
+.bio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 4rem);
+  margin-top: clamp(3rem, 6vw, 5rem);
+  padding: clamp(1.75rem, 3vw, 2.5rem) clamp(1.5rem, 3.5vw, 3rem);
+  border-inline-start: 4px solid var(--mah-gold);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: 0 20px 50px rgba(24, 33, 27, .06)
+}
+
+.bioHeading :global(.section-kicker) {
+  margin-bottom: .5rem
+}
+
+.bioHeading :global(.section-kicker)::before {
+  display: none
+}
+
+.bio h3 {
+  margin: 0;
+  color: var(--mah-green-950);
+  font-size: clamp(1.4rem, 2vw, 1.75rem);
+  font-weight: 700
+}
+
+.bio > p {
+  max-width: none;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.8
+}
+
+:global(html[dir="rtl"]) .mark {
+  transform: none
+}
+
+:global(html[dir="rtl"]) .quote {
+  padding: .15rem clamp(1.1rem, 2vw, 1.5rem) .15rem 0
+}
+
+:global(html[dir="rtl"]) .role,
+:global(html[dir="rtl"]) .nameplate strong {
+  letter-spacing: 0;
+  text-transform: none
+}
+
+@media (max-width: 991px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .figure {
+    max-width: 30rem;
+    margin-inline: auto
+  }
+
+  .bio {
+    grid-template-columns: minmax(0, 1fr)
+  }
+}
+
+@media (max-width: 575px) {
+  .figure::before {
+    inset-inline: -.6rem 1.4rem;
+    inset-block-end: -.6rem
+  }
+
+  .nameplate strong {
+    font-size: 1.25rem
+  }
+
+  .company {
+    font-size: .84rem
+  }
+}

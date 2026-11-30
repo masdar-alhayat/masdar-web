@@ -757,6 +757,76 @@
         ]
       },
       {
+        "title": "CEO Message",
+        "items": [
+          {
+            "label": "Section Label",
+            "en": "CEO Message",
+            "ar": "رسالة الرئيس التنفيذي"
+          },
+          {
+            "label": "Main Heading",
+            "en": "Dear Valued Customers and Partners",
+            "ar": "عملاؤنا وشركاؤنا الكرام"
+          },
+          {
+            "label": "Lead",
+            "en": "At Masdar Al Hayat, we believe the future of food is shaped by curiosity, creativity, and a deep understanding of the people we serve.",
+            "ar": "في مصدر الحياة، نؤمن بأن مستقبل الغذاء يتشكّل بالفضول والإبداع والفهم العميق للناس الذين نخدمهم."
+          },
+          {
+            "label": "Paragraph 1",
+            "en": "Our role is not only to make food and baked goods, but to create products and experiences that bring people together and add value to everyday life.",
+            "ar": "لا يقتصر دورنا على صناعة الأغذية والمخبوزات، بل يمتد إلى ابتكار منتجات وتجارب تجمع الناس وتضيف قيمة إلى حياتهم اليومية."
+          },
+          {
+            "label": "Paragraph 2",
+            "en": "In the fast-moving FMCG industry, lasting growth comes from looking ahead. We must listen closely to consumers, invest in research and innovation, and turn fresh ideas into products that meet changing needs. By combining quality ingredients, modern capabilities, and local insight, we can build brands that earn trust and compete with confidence in Saudi Arabia and beyond.",
+            "ar": "في قطاع السلع الاستهلاكية سريعة التداول، يأتي النمو المستدام من استشراف المستقبل. علينا أن نصغي جيدًا إلى المستهلكين، وأن نستثمر في البحث والابتكار، وأن نحوّل الأفكار الجديدة إلى منتجات تلبي احتياجاتهم المتغيرة. ومن خلال الجمع بين المكونات عالية الجودة والقدرات الحديثة والفهم المحلي، نستطيع بناء علامات تجارية تكسب الثقة وتنافس باقتدار في المملكة العربية السعودية وخارجها."
+          },
+          {
+            "label": "Quote",
+            "en": "My advice to the next generation of FMCG leaders is simple: stay curious, welcome new ideas, and never lose sight of the consumer. Don’t be afraid to take calculated risks. Progress depends on the courage to test new ideas, learn from experience, and keep moving forward.",
+            "ar": "نصيحتي للجيل القادم من قادة قطاع السلع الاستهلاكية سريعة التداول بسيطة: حافظوا على فضولكم، ورحّبوا بالأفكار الجديدة، ولا تغفلوا عن المستهلك أبدًا. لا تخشوا خوض المخاطر المدروسة، فالتقدّم يعتمد على الشجاعة في تجربة الأفكار الجديدة، والتعلّم من التجربة، والمضي قدمًا."
+          },
+          {
+            "label": "Paragraph 3",
+            "en": "Inspired by Saudi Vision 2030, we are proud to contribute to a more dynamic food industry and help take Saudi-made products to wider markets. Thank you for your trust and partnership. Together, we can shape a future full of possibility.",
+            "ar": "مستلهمين من رؤية السعودية 2030، نفخر بالإسهام في صناعة غذائية أكثر حيوية، وفي إيصال المنتجات السعودية الصنع إلى أسواق أوسع. نشكركم على ثقتكم وشراكتكم، ومعًا نستطيع أن نصنع مستقبلًا مليئًا بالفرص."
+          },
+          {
+            "label": "Name",
+            "en": "Eng. Mohammed Binmahfoodh",
+            "ar": "م. محمد بن محفوظ"
+          },
+          {
+            "label": "Role",
+            "en": "Chief Executive Officer",
+            "ar": "الرئيس التنفيذي"
+          },
+          {
+            "label": "Company",
+            "en": "Masdar Al Hayat for Food Industries (Fonte)",
+            "ar": "شركة مصدر الحياة للصناعات الغذائية (فونتي)"
+          },
+          {
+            "label": "Bio Kicker",
+            "en": "Leadership",
+            "ar": "القيادة"
+          },
+          {
+            "label": "Bio Label",
+            "en": "About the CEO",
+            "ar": "نبذة عن الرئيس التنفيذي"
+          },
+          {
+            "label": "Bio",
+            "en": "Eng. Mohammed Binmahfoodh is an innovation-focused business leader with deep experience in the FMCG industry. He builds growth by turning new ideas into better products, stronger customer experiences, and lasting value. His leadership combines a clear vision for the future with a sharp focus on execution—growing sales, strengthening operational performance, and building brands that earn trust across local and regional markets.",
+            "ar": "م. محمد بن محفوظ قائد أعمال يركّز على الابتكار ويتمتع بخبرة واسعة في قطاع السلع الاستهلاكية سريعة التداول. يبني النمو من خلال تحويل الأفكار الجديدة إلى منتجات أفضل وتجارب أقوى للعملاء وقيمة مستدامة. وتجمع قيادته بين رؤية واضحة للمستقبل وتركيز دقيق على التنفيذ، من خلال تنمية المبيعات وتعزيز الأداء التشغيلي وبناء علامات تجارية تحظى بالثقة في الأسواق المحلية والإقليمية."
+          }
+        ]
+      },
+      {
         "title": "Corporate Overview",
         "items": [
           {
